@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ESP-IDF configuration and build files
+build/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+
+# Local data files
+*.csv
+
+# Environment secrets
+.env
+.env.*
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
